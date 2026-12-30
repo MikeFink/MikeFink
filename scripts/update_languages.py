@@ -30,6 +30,9 @@ EXCLUDE_REPOS = {
     for x in os.environ.get("EXCLUDE_REPOS", "").split(",")
     if x.strip()
 }
+_self_repo = os.environ.get("GITHUB_REPOSITORY", "").split("/")[-1].strip()
+if _self_repo:
+    EXCLUDE_REPOS.add(_self_repo)
 
 LANG_COLORS = {
     "C#": "#178600",
