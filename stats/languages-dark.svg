@@ -8,24 +8,24 @@
   </style>
   <rect x="0.5" y="0.5" width="639" height="249" rx="10" class="bg" />
   <text x="24" y="32" class="title">Active Languages</text>
-  <text x="24" y="50" class="subtitle">Aggregated from 17 active repositories (last 365 days)</text>
+  <text x="24" y="50" class="subtitle">Aggregated from 16 active repositories (last 365 days)</text>
   <defs>
     <clipPath id="bar-clip">
       <rect x="0" y="0" width="592" height="12" rx="6" />
     </clipPath>
   </defs>
   <g transform="translate(24, 66)" clip-path="url(#bar-clip)">
-    <rect x="0.00" y="0" width="220.91" height="12" fill="#3178c6" /><rect x="220.91" y="0" width="143.24" height="12" fill="#3572A5" /><rect x="364.15" y="0" width="84.49" height="12" fill="#178600" /><rect x="448.64" y="0" width="45.78" height="12" fill="#ff3e00" /><rect x="494.43" y="0" width="33.04" height="12" fill="#00ADD8" /><rect x="527.47" y="0" width="26.33" height="12" fill="#f1e05a" /><rect x="553.79" y="0" width="24.80" height="12" fill="#ff5a03" /><rect x="578.59" y="0" width="6.50" height="12" fill="#dea584" /><rect x="585.09" y="0" width="5.82" height="12" fill="#000080" />
+    <rect x="0.00" y="0" width="221.34" height="12" fill="#3178c6" /><rect x="221.34" y="0" width="142.36" height="12" fill="#3572A5" /><rect x="363.70" y="0" width="84.66" height="12" fill="#178600" /><rect x="448.36" y="0" width="45.87" height="12" fill="#ff3e00" /><rect x="494.24" y="0" width="33.11" height="12" fill="#00ADD8" /><rect x="527.34" y="0" width="26.38" height="12" fill="#f1e05a" /><rect x="553.72" y="0" width="24.84" height="12" fill="#ff5a03" /><rect x="578.56" y="0" width="6.51" height="12" fill="#dea584" /><rect x="585.08" y="0" width="5.83" height="12" fill="#000080" />
   </g>
   <g transform="translate(24, 108)">
     <circle cx="5" cy="-4" r="5" fill="#3178c6" />
     <text x="18" y="0" class="lang-name">TypeScript</text>
-    <text x="276" y="0" text-anchor="end" class="lang-meta">37.3% · 11 repos</text>
+    <text x="276" y="0" text-anchor="end" class="lang-meta">37.4% · 11 repos</text>
   </g>
   <g transform="translate(320, 108)">
     <circle cx="5" cy="-4" r="5" fill="#3572A5" />
     <text x="18" y="0" class="lang-name">Python</text>
-    <text x="276" y="0" text-anchor="end" class="lang-meta">24.2% · 7 repos</text>
+    <text x="276" y="0" text-anchor="end" class="lang-meta">24.0% · 6 repos</text>
   </g>
   <g transform="translate(24, 134)">
     <circle cx="5" cy="-4" r="5" fill="#178600" />
@@ -45,7 +45,7 @@
   <g transform="translate(320, 160)">
     <circle cx="5" cy="-4" r="5" fill="#f1e05a" />
     <text x="18" y="0" class="lang-name">JavaScript</text>
-    <text x="276" y="0" text-anchor="end" class="lang-meta">4.4% · 9 repos</text>
+    <text x="276" y="0" text-anchor="end" class="lang-meta">4.5% · 9 repos</text>
   </g>
   <g transform="translate(24, 186)">
     <circle cx="5" cy="-4" r="5" fill="#ff5a03" />
