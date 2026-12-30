@@ -19,12 +19,12 @@
   </g>
   <g transform="translate(175, 52)">
     <rect x="0" y="0" width="139" height="60" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
-    <text x="14" y="28" class="metric-val">236</text>
+    <text x="14" y="28" class="metric-val">235</text>
     <text x="14" y="47" class="metric-label">Commits (30d)</text>
   </g>
   <g transform="translate(326, 52)">
     <rect x="0" y="0" width="139" height="60" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
-    <text x="14" y="28" class="metric-val">16</text>
+    <text x="14" y="28" class="metric-val">19</text>
     <text x="14" y="47" class="metric-label">Active Repos</text>
   </g>
   <g transform="translate(477, 52)">
@@ -60,23 +60,23 @@
   <text x="595.0" y="205" text-anchor="middle" class="axis-label">D</text>
   <text x="24" y="226" class="section">RECENT FOCUS (LAST 90 DAYS · COMMIT-WEIGHTED)</text>
   <g transform="translate(24, 236)">
+    <rect x="0" y="0" width="112" height="26" rx="13" fill="#eaeef2" stroke="#d0d7de" stroke-width="1" />
+    <circle cx="13" cy="13" r="4.5" fill="#3572A5" />
+    <text x="24" y="17" class="pill-text">Python 36%</text>
+  </g>
+  <g transform="translate(146, 236)">
     <rect x="0" y="0" width="141" height="26" rx="13" fill="#eaeef2" stroke="#d0d7de" stroke-width="1" />
     <circle cx="13" cy="13" r="4.5" fill="#3178c6" />
-    <text x="24" y="17" class="pill-text">TypeScript 56%</text>
+    <text x="24" y="17" class="pill-text">TypeScript 35%</text>
   </g>
-  <g transform="translate(175, 236)">
-    <rect x="0" y="0" width="141" height="26" rx="13" fill="#eaeef2" stroke="#d0d7de" stroke-width="1" />
-    <circle cx="13" cy="13" r="4.5" fill="#f1e05a" />
-    <text x="24" y="17" class="pill-text">JavaScript 30%</text>
-  </g>
-  <g transform="translate(326, 236)">
+  <g transform="translate(297, 236)">
     <rect x="0" y="0" width="104" height="26" rx="13" fill="#eaeef2" stroke="#d0d7de" stroke-width="1" />
-    <circle cx="13" cy="13" r="4.5" fill="#3572A5" />
-    <text x="24" y="17" class="pill-text">Python 8%</text>
-  </g>
-  <g transform="translate(440, 236)">
-    <rect x="0" y="0" width="97" height="26" rx="13" fill="#eaeef2" stroke="#d0d7de" stroke-width="1" />
     <circle cx="13" cy="13" r="4.5" fill="#ff5a03" />
-    <text x="24" y="17" class="pill-text">Astro 4%</text>
+    <text x="24" y="17" class="pill-text">Astro 16%</text>
+  </g>
+  <g transform="translate(411, 236)">
+    <rect x="0" y="0" width="104" height="26" rx="13" fill="#eaeef2" stroke="#d0d7de" stroke-width="1" />
+    <circle cx="13" cy="13" r="4.5" fill="#ff3e00" />
+    <text x="24" y="17" class="pill-text">Svelte 8%</text>
   </g>
 </svg>
