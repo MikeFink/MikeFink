@@ -22,6 +22,7 @@ jobs:
         env:
           STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
           EXCLUDE_REPOS: ${{ secrets.EXCLUDE_REPOS }}
+          EXCLUDE_LANGUAGE_REPOS: ${{ secrets.EXCLUDE_LANGUAGE_REPOS }}
           MAX_AGE_DAYS: "365"
           OUTPUT_DIR: "stats"
         run: python scripts/update_languages.py

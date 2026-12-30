@@ -38,6 +38,11 @@ EXCLUDE_REPOS = {
     for x in os.environ.get("EXCLUDE_REPOS", "").split(",")
     if x.strip()
 }
+EXCLUDE_LANGUAGE_REPOS = {
+    x.strip()
+    for x in os.environ.get("EXCLUDE_LANGUAGE_REPOS", "").split(",")
+    if x.strip()
+}
 _self_repo = os.environ.get("GITHUB_REPOSITORY", "").split("/")[-1].strip()
 if _self_repo:
     EXCLUDE_REPOS.add(_self_repo)
@@ -178,7 +183,11 @@ def fetch_repos_from_api(token, now):
             pushed_at = r.get("pushed_at")
             if not is_within_days(pushed_at, now, MAX_AGE_DAYS):
                 continue
-            langs_map = gh_get_json(r["languages_url"], token)
+            langs_map = (
+                {}
+                if r["name"] in EXCLUDE_LANGUAGE_REPOS
+                else gh_get_json(r["languages_url"], token)
+            )
             commit_dates = fetch_commit_dates(r["commits_url"], token, since_iso)
             repos.append(
                 {
@@ -228,6 +237,7 @@ def compute_all_stats(repos, now):
     trend_weights = defaultdict(float)
     trend_bytes_fallback = defaultdict(int)
     counted_repos = 0
+    lang_counted_repos = 0
     recent_30d_repos = 0
 
     month_keys = last_12_month_keys(now)
@@ -245,26 +255,28 @@ def compute_all_stats(repos, now):
         if not is_within_days(pushed, now, MAX_AGE_DAYS):
             continue
 
-        # Aggregate languages for this repo
+        skip_langs = r["name"] in EXCLUDE_LANGUAGE_REPOS
+
+        # Aggregate languages for this repo (unless excluded from language stats)
         repo_langs = {}
-        for entry in r.get("languages") or []:
-            lname = entry["node"]["name"]
-            size = entry["size"]
-            if lname in EXCLUDE_LANGUAGES:
-                continue
-            repo_langs[lname] = size
-            lang_bytes[lname] += size
-            lang_repos[lname] += 1
+        if not skip_langs:
+            for entry in r.get("languages") or []:
+                lname = entry["node"]["name"]
+                size = entry["size"]
+                if lname in EXCLUDE_LANGUAGES:
+                    continue
+                repo_langs[lname] = size
+                lang_bytes[lname] += size
+                lang_repos[lname] += 1
 
         if repo_langs:
-            counted_repos += 1
-            if is_within_days(pushed, now, RECENT_DAYS):
-                recent_30d_repos += 1
+            lang_counted_repos += 1
             if is_within_days(pushed, now, TREND_DAYS):
                 for lname, size in repo_langs.items():
                     trend_bytes_fallback[lname] += size
 
         # Aggregate commit timestamps (never reading messages or code)
+        repo_commits_year = 0
         repo_commits_trend = 0
         for d_iso in r.get("commitDates") or []:
             dt = parse_iso(d_iso)
@@ -274,6 +286,7 @@ def compute_all_stats(repos, now):
             if delta_days < 0 or delta_days > MAX_AGE_DAYS:
                 continue
             total_commits_year += 1
+            repo_commits_year += 1
             ym = (dt.year, dt.month)
             if ym in month_counts:
                 month_counts[ym] += 1
@@ -282,6 +295,11 @@ def compute_all_stats(repos, now):
             if delta_days <= TREND_DAYS:
                 total_commits_trend += 1
                 repo_commits_trend += 1
+
+        if repo_langs or repo_commits_year > 0 or skip_langs:
+            counted_repos += 1
+            if is_within_days(pushed, now, RECENT_DAYS):
+                recent_30d_repos += 1
 
         # Weight recent language focus by commits in the last TREND_DAYS
         if repo_commits_trend > 0 and repo_langs:
@@ -324,6 +342,7 @@ def compute_all_stats(repos, now):
         "summary_trend": summary_trend,
         "trend_commit_weighted": use_commit_weights,
         "counted_repos": counted_repos,
+        "lang_counted_repos": lang_counted_repos,
         "recent_30d_repos": recent_30d_repos,
         "total_commits_year": total_commits_year,
         "total_commits_30d": total_commits_30d,
@@ -335,7 +354,7 @@ def compute_all_stats(repos, now):
 def render_languages_svg(stats, theme_name):
     t = THEMES[theme_name]
     summary = stats["summary_year"]
-    counted_repos = stats["counted_repos"]
+    counted_repos = stats["lang_counted_repos"]
     top = [item for item in summary if item["pct"] >= MIN_PCT][:10]
     other_items = [item for item in summary if item not in top]
     other_pct = sum(item["pct"] for item in other_items)
