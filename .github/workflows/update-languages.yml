@@ -18,7 +18,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate language SVGs
+      - name: Generate profile SVGs
         env:
           STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
           EXCLUDE_REPOS: ${{ secrets.EXCLUDE_REPOS }}
@@ -30,10 +30,10 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add stats/languages-dark.svg stats/languages-light.svg
+          git add stats/languages-dark.svg stats/languages-light.svg stats/overview-dark.svg stats/overview-light.svg
           if git diff --cached --quiet; then
             echo "No changes to commit."
             exit 0
           fi
-          git commit -m "Update active language stats"
+          git commit -m "Update active profile stats"
           git push
