@@ -11,15 +11,15 @@
   </style>
   <rect x="0.5" y="0.5" width="639" height="279" rx="10" class="bg" />
   <text x="24" y="34" class="title">Activity Snapshot</text>
-  <text x="616" y="34" text-anchor="end" class="subtitle">Updated 2026-12-30</text>
+  <text x="616" y="34" text-anchor="end" class="subtitle">Updated 2026-12-31</text>
   <g transform="translate(24, 52)">
     <rect x="0" y="0" width="139" height="60" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
-    <text x="14" y="28" class="metric-val">1,023</text>
+    <text x="14" y="28" class="metric-val">1,039</text>
     <text x="14" y="47" class="metric-label">Commits (365d)</text>
   </g>
   <g transform="translate(175, 52)">
     <rect x="0" y="0" width="139" height="60" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
-    <text x="14" y="28" class="metric-val">235</text>
+    <text x="14" y="28" class="metric-val">244</text>
     <text x="14" y="47" class="metric-label">Commits (30d)</text>
   </g>
   <g transform="translate(326, 52)">
@@ -33,31 +33,31 @@
     <text x="14" y="47" class="metric-label">Languages</text>
   </g>
   <text x="24" y="134" class="section">MONTHLY COMMITS (LAST 12 MONTHS)</text>
-  <text x="616" y="134" text-anchor="end" class="subtitle">Peak 218/mo</text>
-  <rect x="24.0" y="174.4" width="42.0" height="15.6" rx="3" fill="#0969da" />
-  <text x="45.0" y="205" text-anchor="middle" class="axis-label">J</text>
-  <rect x="74.0" y="167.4" width="42.0" height="22.6" rx="3" fill="#0969da" />
-  <text x="95.0" y="205" text-anchor="middle" class="axis-label">F</text>
+  <text x="616" y="134" text-anchor="end" class="subtitle">Peak 234/mo</text>
+  <rect x="24.0" y="175.5" width="42.0" height="14.5" rx="3" fill="#0969da" />
+  <text x="45.0" y="205" text-anchor="middle" class="axis-label">Jan</text>
+  <rect x="74.0" y="169.0" width="42.0" height="21.0" rx="3" fill="#0969da" />
+  <text x="95.0" y="205" text-anchor="middle" class="axis-label">Feb</text>
   <rect x="124.0" y="185.0" width="42.0" height="5.0" rx="3" fill="#0969da" />
-  <text x="145.0" y="205" text-anchor="middle" class="axis-label">M</text>
+  <text x="145.0" y="205" text-anchor="middle" class="axis-label">Mar</text>
   <rect x="174.0" y="185.0" width="42.0" height="5.0" rx="3" fill="#0969da" />
-  <text x="195.0" y="205" text-anchor="middle" class="axis-label">A</text>
-  <rect x="224.0" y="177.1" width="42.0" height="12.9" rx="3" fill="#0969da" />
-  <text x="245.0" y="205" text-anchor="middle" class="axis-label">M</text>
+  <text x="195.0" y="205" text-anchor="middle" class="axis-label">Apr</text>
+  <rect x="224.0" y="178.0" width="42.0" height="12.0" rx="3" fill="#0969da" />
+  <text x="245.0" y="205" text-anchor="middle" class="axis-label">May</text>
   <rect x="274.0" y="185.0" width="42.0" height="5.0" rx="3" fill="#0969da" />
-  <text x="295.0" y="205" text-anchor="middle" class="axis-label">J</text>
+  <text x="295.0" y="205" text-anchor="middle" class="axis-label">Jun</text>
   <rect x="324.0" y="185.0" width="42.0" height="5.0" rx="3" fill="#0969da" />
-  <text x="345.0" y="205" text-anchor="middle" class="axis-label">J</text>
-  <rect x="374.0" y="179.2" width="42.0" height="10.8" rx="3" fill="#0969da" />
-  <text x="395.0" y="205" text-anchor="middle" class="axis-label">A</text>
-  <rect x="424.0" y="169.1" width="42.0" height="20.9" rx="3" fill="#0969da" />
-  <text x="445.0" y="205" text-anchor="middle" class="axis-label">S</text>
-  <rect x="474.0" y="163.2" width="42.0" height="26.8" rx="3" fill="#0969da" />
-  <text x="495.0" y="205" text-anchor="middle" class="axis-label">O</text>
-  <rect x="524.0" y="144.0" width="42.0" height="46.0" rx="3" fill="#218bff" />
-  <text x="545.0" y="205" text-anchor="middle" class="axis-label">N</text>
-  <rect x="574.0" y="144.2" width="42.0" height="45.8" rx="3" fill="#0969da" />
-  <text x="595.0" y="205" text-anchor="middle" class="axis-label">D</text>
+  <text x="345.0" y="205" text-anchor="middle" class="axis-label">Jul</text>
+  <rect x="374.0" y="180.0" width="42.0" height="10.0" rx="3" fill="#0969da" />
+  <text x="395.0" y="205" text-anchor="middle" class="axis-label">Aug</text>
+  <rect x="424.0" y="170.5" width="42.0" height="19.5" rx="3" fill="#0969da" />
+  <text x="445.0" y="205" text-anchor="middle" class="axis-label">Sep</text>
+  <rect x="474.0" y="165.0" width="42.0" height="25.0" rx="3" fill="#0969da" />
+  <text x="495.0" y="205" text-anchor="middle" class="axis-label">Oct</text>
+  <rect x="524.0" y="147.1" width="42.0" height="42.9" rx="3" fill="#0969da" />
+  <text x="545.0" y="205" text-anchor="middle" class="axis-label">Nov</text>
+  <rect x="574.0" y="144.0" width="42.0" height="46.0" rx="3" fill="#218bff" />
+  <text x="595.0" y="205" text-anchor="middle" class="axis-label">Dec</text>
   <text x="24" y="226" class="section">RECENT FOCUS (LAST 90 DAYS · COMMIT-WEIGHTED)</text>
   <g transform="translate(24, 236)">
     <rect x="0" y="0" width="112" height="26" rx="13" fill="#eaeef2" stroke="#d0d7de" stroke-width="1" />
@@ -67,16 +67,16 @@
   <g transform="translate(146, 236)">
     <rect x="0" y="0" width="141" height="26" rx="13" fill="#eaeef2" stroke="#d0d7de" stroke-width="1" />
     <circle cx="13" cy="13" r="4.5" fill="#3178c6" />
-    <text x="24" y="17" class="pill-text">TypeScript 34%</text>
+    <text x="24" y="17" class="pill-text">TypeScript 35%</text>
   </g>
   <g transform="translate(297, 236)">
     <rect x="0" y="0" width="104" height="26" rx="13" fill="#eaeef2" stroke="#d0d7de" stroke-width="1" />
     <circle cx="13" cy="13" r="4.5" fill="#ff5a03" />
-    <text x="24" y="17" class="pill-text">Astro 16%</text>
+    <text x="24" y="17" class="pill-text">Astro 14%</text>
   </g>
   <g transform="translate(411, 236)">
     <rect x="0" y="0" width="104" height="26" rx="13" fill="#eaeef2" stroke="#d0d7de" stroke-width="1" />
     <circle cx="13" cy="13" r="4.5" fill="#ff3e00" />
-    <text x="24" y="17" class="pill-text">Svelte 8%</text>
+    <text x="24" y="17" class="pill-text">Svelte 7%</text>
   </g>
 </svg>
